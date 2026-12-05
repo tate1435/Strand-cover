@@ -1,0 +1,150 @@
+{
+  "name": "Minimalist White + Extended",
+  "author": "sweatycab (custom)",
+  "version": "1.0.0",
+  "filters": [
+    {
+      "id": "minimalist-white-4k",
+      "name": "4K",
+      "category": "Resolution",
+      "regex": "(?i)\\b(2160p|4k|uhd)\\b",
+      "tagColor": "#1A1A1A",
+      "borderColor": "#FFFFFFFF",
+      "fillEnabled": true,
+      "borderEnabled": true,
+      "logoTintEnabled": false
+    },
+    {
+      "id": "minimalist-white-1080p",
+      "name": "1080p",
+      "category": "Resolution",
+      "regex": "(?i)\\b1080p\\b",
+      "tagColor": "#1A1A1A",
+      "borderColor": "#FFFFFFFF",
+      "fillEnabled": true,
+      "borderEnabled": true,
+      "logoTintEnabled": false
+    },
+    {
+      "id": "minimalist-white-720p",
+      "name": "720p",
+      "category": "Resolution",
+      "regex": "(?i)\\b720p\\b",
+      "tagColor": "#1A1A1A",
+      "borderColor": "#FFFFFFFF",
+      "fillEnabled": true,
+      "borderEnabled": true,
+      "logoTintEnabled": false
+    },
+    {
+      "id": "minimalist-white-dv",
+      "name": "DV",
+      "category": "HDR",
+      "regex": "(?i)\\b(dv|dovi|dolby[\\s._-]*vision)\\b",
+      "tagColor": "#1A1A1A",
+      "borderColor": "#FFFFFFFF",
+      "fillEnabled": true,
+      "borderEnabled": true,
+      "logoTintEnabled": false
+    },
+    {
+      "id": "minimalist-white-hdr10plus",
+      "name": "HDR10+",
+      "category": "HDR",
+      "regex": "(?i)\\bhdr10(?:\\+|plus)\\b",
+      "tagColor": "#1A1A1A",
+      "borderColor": "#FFFFFFFF",
+      "fillEnabled": true,
+      "borderEnabled": true,
+      "logoTintEnabled": false
+    },
+    {
+      "id": "minimalist-white-hdr",
+      "name": "HDR",
+      "category": "HDR",
+      "regex": "(?i)\\bhdr(?:10)?\\b",
+      "tagColor": "#1A1A1A",
+      "borderColor": "#FFFFFFFF",
+      "fillEnabled": true,
+      "borderEnabled": true,
+      "logoTintEnabled": false
+    },
+    {
+      "id": "minimalist-white-atmos",
+      "name": "ATMOS",
+      "category": "Audio",
+      "regex": "(?i)\\batmos\\b",
+      "tagColor": "#1A1A1A",
+      "borderColor": "#FFFFFFFF",
+      "fillEnabled": true,
+      "borderEnabled": true,
+      "logoTintEnabled": false
+    },
+    {
+      "id": "minimalist-white-truehd",
+      "name": "TrueHD",
+      "category": "Audio",
+      "regex": "(?i)\\btrue[\\s._-]*hd\\b",
+      "tagColor": "#1A1A1A",
+      "borderColor": "#FFFFFFFF",
+      "fillEnabled": true,
+      "borderEnabled": true,
+      "logoTintEnabled": false
+    },
+    {
+      "id": "minimalist-white-dts-hd",
+      "name": "DTS-HD",
+      "category": "Audio",
+      "regex": "(?i)\\bdts[\\s._-]*hd(?:[\\s._-]*ma)?\\b",
+      "tagColor": "#1A1A1A",
+      "borderColor": "#FFFFFFFF",
+      "fillEnabled": true,
+      "borderEnabled": true,
+      "logoTintEnabled": false
+    },
+    {
+      "id": "minimalist-white-remux",
+      "name": "REMUX",
+      "category": "Quality",
+      "regex": "(?i)\\bremux\\b",
+      "tagColor": "#1A1A1A",
+      "borderColor": "#FFFFFFFF",
+      "fillEnabled": true,
+      "borderEnabled": true,
+      "logoTintEnabled": false
+    },
+    {
+      "id": "minimalist-white-bluray",
+      "name": "BluRay",
+      "category": "Quality",
+      "regex": "(?i)\\b(?:blu[\\s._-]*ray|bdrip|brrip)\\b",
+      "tagColor": "#1A1A1A",
+      "borderColor": "#FFFFFFFF",
+      "fillEnabled": true,
+      "borderEnabled": true,
+      "logoTintEnabled": false
+    },
+    {
+      "id": "minimalist-white-web-dl",
+      "name": "WEB-DL",
+      "category": "Quality",
+      "regex": "(?i)\\bweb[\\s._-]*dl\\b",
+      "tagColor": "#1A1A1A",
+      "borderColor": "#FFFFFFFF",
+      "fillEnabled": true,
+      "borderEnabled": true,
+      "logoTintEnabled": false
+    },
+    {
+      "id": "minimalist-white-extended",
+      "name": "EXTENDED",
+      "category": "Quality",
+      "regex": "(?i)\\bExtended[\\s._-]*(?:Edition|Cut)\\b",
+      "tagColor": "#1A1A1A",
+      "borderColor": "#FFFFFFFF",
+      "fillEnabled": true,
+      "borderEnabled": true,
+      "logoTintEnabled": false
+    }
+  ]
+}
