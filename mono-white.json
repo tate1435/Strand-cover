@@ -284,7 +284,7 @@
       "name": "DTS-HD",
       "groupId": "ga",
       "isEnabled": true,
-      "pattern": "(?is)^(?=.*?(?:(?:(?<![a-z0-9])(?:(?:dts[-_. ]?hd|dtshd)(?![-_. ]?(?:ma|master)))(?![a-z0-9]))))(?!.*(?:(?:(?:(?<![a-z0-9])(?:dts(?:[-_: ]?x|[.]x)(?!26[45]))(?![a-z0-9]))|(?:(?<![a-z0-9])(?:dts[-_. ]?(?:hd[-_. ]?)?(?:ma|master[-_. ]?audio)|dtshdma)(?![a-z0-9])))))(?!(?=.*?(?:(?:(?:(?<![a-z0-9])(?:atmos|ddpa\\d?)(?![a-z0-9]))|(?:(?<![a-z0-9])(?:true[-_. ]?hd)(?![a-z0-9])))))(?=.*?(?:(?:(?<![a-z0-9])(?:flac)(?![a-z0-9])))))",
+      "pattern": "(?is)^(?=.*?(?:(?<![a-z0-9])(?:dts[-_. ]?hd(?:[-_. ]?(?:ma|master(?:[-_. ]?audio)?))?|dtshd(?:ma)?)(?![a-z0-9])))(?!.*(?:(?<![a-z0-9])(?:dts(?:[-_: ]?x|[.]x)(?!26[45]))(?![a-z0-9])))",
       "imageURL": "https://raw.githubusercontent.com/weebzone/nuvio-badges/main/images/mono/dts-hd.png?rev=6c947c19ef",
       "tagColor": "#00000000",
       "borderColor": "#FFFFFF59",
