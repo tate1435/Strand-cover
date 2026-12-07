@@ -261,7 +261,7 @@
       "tagColor": "#00000000",
       "borderColor": "#FFFFFF",
       "textColor": "#FFFFFF",
-      "tagStyle": "filled",
+      "tagStyle": "bordered",
       "isEnabled": true,
       "type": "filter"
     },
