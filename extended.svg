@@ -1,8 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 166 35" width="166" height="35">
-  <rect width="166" height="35" rx="8" fill="#1c1c1e"/>
-  <rect x="9" y="4" width="148" height="27" rx="7"
-        fill="none" stroke="#fff" stroke-width="1.5"/>
-  <text x="83" y="24" text-anchor="middle"
-        font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="600"
-        fill="#fff">EXTENDED</text>
-</svg>
+{
+  "groupId": "gv",
+  "id": "v-extended",
+  "imageURL": "https://raw.githubusercontent.com/tate1435/Strand-cover/main/extended.svg?v=17",
+  "isEnabled": true,
+  "name": "Extended",
+  "pattern": "(?i)\\b(?:extended(?:[\\s._-]?(?:cut|edition|version))?|uncut|director'?s[\\s._-]?cut)\\b",
+  "tagColor": "#00000000",
+  "tagStyle": "bordered",
+  "textColor": "#FFFFFF",
+  "type": "filter",
+  "borderColor": "#FFFFFF"
+}
