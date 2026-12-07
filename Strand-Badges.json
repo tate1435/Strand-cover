@@ -359,7 +359,7 @@
         {
       "groupId": "gv",
       "id": "v-extended",
-      "imageURL": "https://raw.githubusercontent.com/tate1435/Strand-cover/refs/heads/main/extended.svg?v=11",
+      "imageURL": "https://raw.githubusercontent.com/tate1435/Strand-cover/refs/heads/main/extended.svg?v=12",
       "isEnabled": true,
       "name": "Extended",
       "pattern": "(?i)\\b(?:extended(?:[\\s._-]?(?:cut|edition|version))?|ext)\\b",
