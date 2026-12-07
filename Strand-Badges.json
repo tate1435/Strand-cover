@@ -523,7 +523,7 @@
       "id": "2d22dddc-3c61-4893-92f8-b88adc69d5c6",
       "groupId": "d3e8e063-69f8-4065-8d22-3dc40b940f36",
       "name": "EXTENDED CUT",
-      "pattern": "",
+      "pattern": "\\b(extended([._\\s-]?cut)?|ext([._\\s-]?cut)?|director'?s?[._\\s-]?cut|unrated|uncut)\\b",
       "imageURL": "",
       "tagColor": "#000000",
       "borderColor": "#FFFFFF",
