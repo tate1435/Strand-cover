@@ -36,18 +36,18 @@
       "name": "Audio"
     },
     {
-      "borderColor": "#00000000",
-      "color": "#FFD700",
-      "id": "gc",
-      "isExpanded": true,
-      "name": "Channels"
-    },
-    {
       "id": "d3e8e063-69f8-4065-8d22-3dc40b940f36",
       "name": "Extended",
       "color": "#00000000",
       "borderColor": "#00000000",
       "isExpanded": true
+    },
+    {
+      "borderColor": "#00000000",
+      "color": "#FFD700",
+      "id": "gc",
+      "isExpanded": true,
+      "name": "Channels"
     }
   ],
   "filters": [
@@ -520,6 +520,19 @@
       "borderColor": "#FFFFFF"
     },
     {
+      "id": "2d22dddc-3c61-4893-92f8-b88adc69d5c6",
+      "groupId": "d3e8e063-69f8-4065-8d22-3dc40b940f36",
+      "name": "EXTENDED CUT",
+      "pattern": "",
+      "imageURL": "",
+      "tagColor": "#000000",
+      "borderColor": "#FFFFFF",
+      "textColor": "#FFFFFFFF",
+      "tagStyle": "bordered",
+      "isEnabled": true,
+      "type": "filter"
+    },
+    {
       "groupId": "gc",
       "id": "ch-71",
       "imageURL": "https://cdn.jsdelivr.net/gh/sweatycab/nuvio-minimalist-badges@main/badges/white-71.svg",
@@ -557,19 +570,6 @@
       "textColor": "#FFFFFF",
       "type": "filter",
       "borderColor": "#FFFFFF"
-    },
-    {
-      "id": "2d22dddc-3c61-4893-92f8-b88adc69d5c6",
-      "groupId": "d3e8e063-69f8-4065-8d22-3dc40b940f36",
-      "name": "EXTENDED CUT",
-      "pattern": "",
-      "imageURL": "",
-      "tagColor": "#000000",
-      "borderColor": "#FFFFFF",
-      "textColor": "#FFFFFFFF",
-      "tagStyle": "bordered",
-      "isEnabled": true,
-      "type": "filter"
     }
   ]
 }
