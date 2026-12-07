@@ -41,6 +41,13 @@
       "id": "gc",
       "isExpanded": true,
       "name": "Channels"
+    },
+    {
+      "id": "d3e8e063-69f8-4065-8d22-3dc40b940f36",
+      "name": "Extended",
+      "color": "#00000000",
+      "borderColor": "#00000000",
+      "isExpanded": true
     }
   ],
   "filters": [
@@ -243,7 +250,7 @@
       "groupId": "gq",
       "id": "q-r5",
       "imageURL": "https://cdn.jsdelivr.net/gh/sweatycab/nuvio-minimalist-badges@main/badges/white-R5.svg",
-      "isEnabled": true,
+      "isEnabled": false,
       "name": "R5",
       "pattern": "(?i)\\br5\\b",
       "tagColor": "#00000000",
@@ -251,19 +258,6 @@
       "textColor": "#FFFFFF",
       "type": "filter",
       "borderColor": "#FFFFFF"
-    },
-    {
-      "id": "9c72a6b9-4692-42a1-972e-b003b1a27192",
-      "groupId": "gq",
-      "name": "EXTENDED CUT",
-      "pattern": "\\b(extended([._\\s-]?cut)?|ext([._\\s-]?cut)?|director'?s?[._\\s-]?cut|unrated|uncut)\\b",
-      "imageURL": "",
-      "tagColor": "#00000000",
-      "borderColor": "#FFFFFF",
-      "textColor": "#FFFFFF",
-      "tagStyle": "bordered",
-      "isEnabled": true,
-      "type": "filter"
     },
     {
       "groupId": "gv",
@@ -563,6 +557,19 @@
       "textColor": "#FFFFFF",
       "type": "filter",
       "borderColor": "#FFFFFF"
+    },
+    {
+      "id": "2d22dddc-3c61-4893-92f8-b88adc69d5c6",
+      "groupId": "d3e8e063-69f8-4065-8d22-3dc40b940f36",
+      "name": "EXTENDED CUT",
+      "pattern": "",
+      "imageURL": "",
+      "tagColor": "#000000",
+      "borderColor": "#FFFFFF",
+      "textColor": "#FFFFFFFF",
+      "tagStyle": "bordered",
+      "isEnabled": true,
+      "type": "filter"
     }
   ]
 }
