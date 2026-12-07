@@ -564,9 +564,9 @@
       "name": "EXTENDED CUT",
       "pattern": "\\b(extended([._\\s-]?cut)?|ext([._\\s-]?cut)?)\\b",
       "imageURL": "",
-      "tagColor": "#000000",
+      "tagColor": "#00000000",
       "borderColor": "#FFFFFF",
-      "textColor": "#FFFFFFFF",
+      "textColor": "#FFFFFF",
       "tagStyle": "bordered",
       "isEnabled": true,
       "type": "filter"
