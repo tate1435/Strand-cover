@@ -1,31 +1,31 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 76" width="400" height="76" fill="#FFFFFF">
   <!-- E -->
-  <rect x="48" y="18" width="9" height="40"/>
-  <rect x="48" y="18" width="28" height="8"/>
-  <rect x="48" y="34" width="24" height="8"/>
-  <rect x="48" y="50" width="28" height="8"/>
+  <rect x="62" y="18" width="9" height="40"/>
+  <rect x="62" y="18" width="28" height="8"/>
+  <rect x="62" y="34" width="24" height="8"/>
+  <rect x="62" y="50" width="28" height="8"/>
   <!-- X -->
-  <polygon points="85,18 96,18 119,58 108,58"/>
-  <polygon points="108,18 119,18 96,58 85,58"/>
+  <polygon points="99,18 110,18 133,58 122,58"/>
+  <polygon points="122,18 133,18 110,58 99,58"/>
   <!-- T -->
-  <rect x="126" y="18" width="34" height="8"/>
-  <rect x="138.5" y="18" width="9" height="40"/>
+  <rect x="140" y="18" width="34" height="8"/>
+  <rect x="152.5" y="18" width="9" height="40"/>
   <!-- E -->
-  <rect x="169" y="18" width="9" height="40"/>
-  <rect x="169" y="18" width="28" height="8"/>
-  <rect x="169" y="34" width="24" height="8"/>
-  <rect x="169" y="50" width="28" height="8"/>
+  <rect x="183" y="18" width="9" height="40"/>
+  <rect x="183" y="18" width="28" height="8"/>
+  <rect x="183" y="34" width="24" height="8"/>
+  <rect x="183" y="50" width="28" height="8"/>
   <!-- N -->
-  <rect x="206" y="18" width="9" height="40"/>
-  <polygon points="206,18 216,18 238,58 228,58"/>
-  <rect x="229" y="18" width="9" height="40"/>
+  <rect x="220" y="18" width="9" height="40"/>
+  <polygon points="220,18 230,18 252,58 242,58"/>
+  <rect x="243" y="18" width="9" height="40"/>
   <!-- D -->
-  <path d="M247 18h18c11 0 18 7 18 20s-7 20-18 20h-18V18zm9 8v24h8c6 0 10-4 10-12s-4-12-10-12h-8z"/>
+  <path d="M261 18h18c11 0 18 7 18 20s-7 20-18 20h-18V18zm9 8v24h8c6 0 10-4 10-12s-4-12-10-12h-8z"/>
   <!-- E -->
-  <rect x="292" y="18" width="9" height="40"/>
-  <rect x="292" y="18" width="28" height="8"/>
-  <rect x="292" y="34" width="24" height="8"/>
-  <rect x="292" y="50" width="28" height="8"/>
+  <rect x="306" y="18" width="9" height="40"/>
+  <rect x="306" y="18" width="28" height="8"/>
+  <rect x="306" y="34" width="24" height="8"/>
+  <rect x="306" y="50" width="28" height="8"/>
   <!-- D -->
-  <path d="M329 18h18c11 0 18 7 18 20s-7 20-18 20h-18V18zm9 8v24h8c6 0 10-4 10-12s-4-12-10-12h-8z"/>
+  <path d="M343 18h18c11 0 18 7 18 20s-7 20-18 20h-18V18zm9 8v24h8c6 0 10-4 10-12s-4-12-10-12h-8z"/>
 </svg>
