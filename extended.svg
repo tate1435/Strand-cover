@@ -1,50 +1,50 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 176 32" fill="#FFFFFF" fill-rule="evenodd">
-  <!-- EXTENDED (x=8..94, y=9..23) -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 32" fill="#FFFFFF" fill-rule="evenodd">
+  <!-- EXTENDED (x=6..76, y=9..23) -->
   <!-- E -->
-  <rect x="8" y="9" width="2.2" height="14"/>
-  <rect x="8" y="9" width="8.5" height="2.4"/>
-  <rect x="8" y="14.8" width="7.2" height="2.4"/>
-  <rect x="8" y="20.6" width="8.5" height="2.4"/>
+  <rect x="6" y="9" width="1.8" height="14"/>
+  <rect x="6" y="9" width="7" height="2.4"/>
+  <rect x="6" y="14.8" width="5.9" height="2.4"/>
+  <rect x="6" y="20.6" width="7" height="2.4"/>
 
   <!-- X -->
-  <polygon points="19,9 21.8,9 28,23 25.2,23"/>
-  <polygon points="25.2,9 28,9 21.8,23 19,23"/>
+  <polygon points="14.5,9 16.8,9 21.8,23 19.5,23"/>
+  <polygon points="19.5,9 21.8,9 16.8,23 14.5,23"/>
 
   <!-- T -->
-  <rect x="30.5" y="9" width="9" height="2.4"/>
-  <rect x="33.9" y="9" width="2.2" height="14"/>
+  <rect x="23.5" y="9" width="7.5" height="2.4"/>
+  <rect x="26.35" y="9" width="1.8" height="14"/>
 
   <!-- E -->
-  <rect x="42" y="9" width="2.2" height="14"/>
-  <rect x="42" y="9" width="8.5" height="2.4"/>
-  <rect x="42" y="14.8" width="7.2" height="2.4"/>
-  <rect x="42" y="20.6" width="8.5" height="2.4"/>
+  <rect x="32.5" y="9" width="1.8" height="14"/>
+  <rect x="32.5" y="9" width="7" height="2.4"/>
+  <rect x="32.5" y="14.8" width="5.9" height="2.4"/>
+  <rect x="32.5" y="20.6" width="7" height="2.4"/>
 
   <!-- N -->
-  <rect x="53" y="9" width="2.2" height="14"/>
-  <polygon points="53,9 55.4,9 62,23 59.6,23"/>
-  <rect x="59.8" y="9" width="2.2" height="14"/>
+  <rect x="41" y="9" width="1.8" height="14"/>
+  <polygon points="41,9 43,9 48.5,23 46.5,23"/>
+  <rect x="46.7" y="9" width="1.8" height="14"/>
 
   <!-- D -->
-  <path d="M64.5 9h3.8c3.4 0 5.4 3 5.4 7s-2 7-5.4 7h-3.8V9zm2.2 2.4v9.2h1.6c1.9 0 3.1-1.9 3.1-4.6s-1.2-4.6-3.1-4.6h-1.6z"/>
+  <path d="M50.5 9h3.1c2.8 0 4.5 3 4.5 7s-1.7 7-4.5 7h-3.1V9zm1.8 2.4v9.2h1.3c1.6 0 2.6-1.9 2.6-4.6s-1-4.6-2.6-4.6h-1.3z"/>
 
   <!-- E -->
-  <rect x="76" y="9" width="2.2" height="14"/>
-  <rect x="76" y="9" width="8.5" height="2.4"/>
-  <rect x="76" y="14.8" width="7.2" height="2.4"/>
-  <rect x="76" y="20.6" width="8.5" height="2.4"/>
+  <rect x="60" y="9" width="1.8" height="14"/>
+  <rect x="60" y="9" width="7" height="2.4"/>
+  <rect x="60" y="14.8" width="5.9" height="2.4"/>
+  <rect x="60" y="20.6" width="7" height="2.4"/>
 
   <!-- D -->
-  <path d="M87 9h3.8c3.4 0 5.4 3 5.4 7s-2 7-5.4 7H87V9zm2.2 2.4v9.2h1.6c1.9 0 3.1-1.9 3.1-4.6s-1.2-4.6-3.1-4.6h-1.6z"/>
+  <path d="M69 9h3.1c2.8 0 4.5 3 4.5 7s-1.7 7-4.5 7H69V9zm1.8 2.4v9.2h1.3c1.6 0 2.6-1.9 2.6-4.6s-1-4.6-2.6-4.6h-1.3z"/>
 
-  <!-- CUT (x=104..168, y=9..23) -->
+  <!-- CUT (x=86..138, y=9..23) -->
   <!-- C -->
-  <path d="M117.5 11.8a7.2 7.2 0 1 0 0 8.4l-2-1.5a4.8 4.8 0 1 1 0-5.4l2-1.5z"/>
+  <path d="M98.5 11.8a7.2 7.2 0 1 0 0 8.4l-1.8-1.5a4.8 4.8 0 1 1 0-5.4l1.8-1.5z"/>
 
   <!-- U -->
-  <path d="M121 9h2.5v8.4c0 2.2 1.4 3.4 3.5 3.4s3.5-1.2 3.5-3.4V9h2.5v8.4c0 3.7-2.5 5.8-6 5.8s-6-2.1-6-5.8V9z"/>
+  <path d="M101.5 9h2.2v8.4c0 2.2 1.2 3.4 3 3.4s3-1.2 3-3.4V9h2.2v8.4c0 3.7-2.2 5.8-5.2 5.8s-5.2-2.1-5.2-5.8V9z"/>
 
   <!-- T -->
-  <rect x="137" y="9" width="10.5" height="2.4"/>
-  <rect x="141.15" y="9" width="2.2" height="14"/>
+  <rect x="115.5" y="9" width="9" height="2.4"/>
+  <rect x="119.1" y="9" width="1.8" height="14"/>
 </svg>
