@@ -1,31 +1,31 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 76" width="400" height="76" fill="#FFFFFF">
   <!-- E -->
-  <rect x="74" y="18" width="8" height="40"/>
-  <rect x="74" y="18" width="24" height="7.5"/>
-  <rect x="74" y="34.25" width="20" height="7.5"/>
-  <rect x="74" y="50.5" width="24" height="7.5"/>
+  <rect x="84" y="18" width="8" height="40"/>
+  <rect x="84" y="18" width="24" height="7.5"/>
+  <rect x="84" y="34.25" width="20" height="7.5"/>
+  <rect x="84" y="50.5" width="24" height="7.5"/>
   <!-- X -->
-  <polygon points="105,18 114.5,18 134.5,58 125,58"/>
-  <polygon points="125,18 134.5,18 114.5,58 105,58"/>
+  <polygon points="115,18 124.5,18 144.5,58 135,58"/>
+  <polygon points="135,18 144.5,18 124.5,58 115,58"/>
   <!-- T -->
-  <rect x="140" y="18" width="29" height="7.5"/>
-  <rect x="150.5" y="18" width="8" height="40"/>
+  <rect x="150" y="18" width="29" height="7.5"/>
+  <rect x="160.5" y="18" width="8" height="40"/>
   <!-- E -->
-  <rect x="175" y="18" width="8" height="40"/>
-  <rect x="175" y="18" width="24" height="7.5"/>
-  <rect x="175" y="34.25" width="20" height="7.5"/>
-  <rect x="175" y="50.5" width="24" height="7.5"/>
+  <rect x="185" y="18" width="8" height="40"/>
+  <rect x="185" y="18" width="24" height="7.5"/>
+  <rect x="185" y="34.25" width="20" height="7.5"/>
+  <rect x="185" y="50.5" width="24" height="7.5"/>
   <!-- N -->
-  <rect x="206" y="18" width="8" height="40"/>
-  <polygon points="206,18 214.5,18 233.5,58 225,58"/>
-  <rect x="226" y="18" width="8" height="40"/>
+  <rect x="216" y="18" width="8" height="40"/>
+  <polygon points="216,18 224.5,18 243.5,58 235,58"/>
+  <rect x="236" y="18" width="8" height="40"/>
   <!-- D -->
-  <path d="M241 18h15c9.5 0 15.5 6.8 15.5 20s-6 20-15.5 20h-15V18zm8 7.5v25h6.5c5.2 0 8.5-4.2 8.5-12.5s-3.3-12.5-8.5-12.5H249z"/>
+  <path d="M251 18h15c9.5 0 15.5 6.8 15.5 20s-6 20-15.5 20h-15V18zm8 7.5v25h6.5c5.2 0 8.5-4.2 8.5-12.5s-3.3-12.5-8.5-12.5H259z"/>
   <!-- E -->
-  <rect x="278" y="18" width="8" height="40"/>
-  <rect x="278" y="18" width="24" height="7.5"/>
-  <rect x="278" y="34.25" width="20" height="7.5"/>
-  <rect x="278" y="50.5" width="24" height="7.5"/>
+  <rect x="288" y="18" width="8" height="40"/>
+  <rect x="288" y="18" width="24" height="7.5"/>
+  <rect x="288" y="34.25" width="20" height="7.5"/>
+  <rect x="288" y="50.5" width="24" height="7.5"/>
   <!-- D -->
-  <path d="M309 18h15c9.5 0 15.5 6.8 15.5 20s-6 20-15.5 20h-15V18zm8 7.5v25h6.5c5.2 0 8.5-4.2 8.5-12.5s-3.3-12.5-8.5-12.5H317z"/>
+  <path d="M319 18h15c9.5 0 15.5 6.8 15.5 20s-6 20-15.5 20h-15V18zm8 7.5v25h6.5c5.2 0 8.5-4.2 8.5-12.5s-3.3-12.5-8.5-12.5H327z"/>
 </svg>
